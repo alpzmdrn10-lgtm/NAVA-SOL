@@ -18,3 +18,12 @@ if (menuButton && navigation) {
 }
 
 console.log("NAVA SOL website loaded.");
+const launchScreen = document.getElementById("launchScreen");
+const enterButton = document.getElementById("enterSite");
+if (launchScreen && enterButton) {
+  enterButton.addEventListener("click", () => {
+    launchScreen.classList.add("leaving");
+    document.body.classList.remove("intro-active");
+    window.setTimeout(() => launchScreen.remove(), 850);
+  });
+}
